@@ -15,3 +15,21 @@ function print(n){
 a = 2
 
 print(a)
+
+// Print 1 to n using recursion
+
+
+
+function print1(n){
+
+    if(n>x) return 
+    console.log(n)
+    n=n+1 
+    print1(n)
+
+    // print(++n) -  this is also a valid way to write the above code
+
+}
+x = 10
+
+print1(1)
