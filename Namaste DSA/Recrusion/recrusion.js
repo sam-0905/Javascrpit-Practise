@@ -1,0 +1,17 @@
+// Print n to 1 using recursion
+
+function print(n){
+
+    // Always write a base case as a first step  in recursion
+    if(n==0 || n<1 )return;
+    console.log(n);
+    n = n-1
+    print(n)
+
+    // Print(--n) - this is also a valid way to write the above code
+
+}
+
+a = 2
+
+print(a)
