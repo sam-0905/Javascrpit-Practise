@@ -33,3 +33,17 @@ function print1(n){
 x = 10
 
 print1(1)
+
+
+
+
+// Sum of first n numbers
+
+
+function sum(n){
+
+    if(n==0) return 0
+
+    return n + sum(n-1)
+
+}
