@@ -35,8 +35,6 @@ x = 10
 print1(1)
 
 
-
-
 // Sum of first n numbers
 
 
@@ -45,5 +43,17 @@ function sum(n){
     if(n==0) return 0
 
     return n + sum(n-1)
+
+}
+
+// Sum of all numbers in array using Recursion
+
+let arr = [5, 2, 6, 1, 3];
+
+function sumOfArray(n){
+
+    if(n==0) return arr[n] // arr[0]
+
+    return arr[n] + sumOfArray (n-1)
 
 }
