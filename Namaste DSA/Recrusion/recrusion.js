@@ -34,6 +34,10 @@ x = 10
 
 print1(1)
 
+// Basic sum Recursion formula is 
+
+sum(n) = n + sum(n-1)  // sum(0) = 0
+
 
 // Sum of first n numbers
 
