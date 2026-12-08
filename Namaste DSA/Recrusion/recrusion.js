@@ -79,3 +79,12 @@ function sumOfOddArray(n){
     return (isOdd ? arr[n] : 0 ) + sumOfOddArray(n-1)
 
 }
+
+
+//Function to calculate factorial of a number using Recursion
+
+
+function factorial(n){
+    if(n==0 || n ==1 ) return 1
+    return n * factorial(n-1)
+}
