@@ -65,3 +65,17 @@ function sumOfArray(n){
 // By calling the function sumOfArray with the last index of the array, we can get the sum of all elements in the array. It takes the last index of the array as an argument and recursively adds the elements of the array until it reaches the base case (n==0).
 
 sumOfArray(arr.length-1)  // arr.length-1 = 4
+
+
+
+// Sum of odd numbers in array using Recursion
+
+function sumOfOddArray(n){
+
+    isOdd = arr[n] % 2 != 0 
+
+    if(n ==0 ) return isOdd ?  arr[n] : 0
+
+    return (isOdd ? arr[n] : 0 ) + sumOfOddArray(n-1)
+
+}
