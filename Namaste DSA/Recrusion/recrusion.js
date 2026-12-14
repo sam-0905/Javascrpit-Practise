@@ -88,3 +88,13 @@ function factorial(n){
     if(n==0 || n ==1 ) return 1
     return n * factorial(n-1)
 }
+
+
+// Power of Two
+
+/**
+ * The first base case would be if 1 return true, because 2^0 = 1. 
+ * The second base case would be if n is less than 1 return false, because 2 raised to any negative number is not a power of two.
+ * Third would be if odd number return false, because 2 raised to any positive integer is always even.
+ * */ 
+
