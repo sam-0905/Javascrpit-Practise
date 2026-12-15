@@ -105,3 +105,12 @@ function isPowerOfTwo(n){
 
     return isPowerOfTwo(n/2)
 }
+
+
+// fibonacci series using Recursion
+
+// The Fibonacci sequence is a series of numbers where each number is the sum of the two preceding ones, usually starting with 0 and 1. 
+
+// The recursive formula for Fibonacci is:
+
+// fib(n) = fib(n-1) + fib(n-2)  // fib(0) = 0, fib(1) = 1  
