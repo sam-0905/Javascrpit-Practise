@@ -114,3 +114,11 @@ function isPowerOfTwo(n){
 // The recursive formula for Fibonacci is:
 
 // fib(n) = fib(n-1) + fib(n-2)  // fib(0) = 0, fib(1) = 1  
+
+// It will calculate using the index of the Fibonacci series. For example, if we call fib(5), it will return the 5th number in the Fibonacci series, which is 5 (0, 1, 1, 2, 3, 5).
+
+
+function fib(n){
+    if( n <= 1) return n
+        return fib(n-1) + fib(n-2)
+}
